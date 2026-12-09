@@ -121,7 +121,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Coinsph Agentic Access](https://apis.io/agentic-access/coinsph/coinsph-agentic-access/)
+- [Coins.ph Agentic Access](https://apis.io/agentic-access/coinsph/coinsph-agentic-access/)
+
+#### JSON Schema (42)
+
+The data models the API reads and writes.
+
+- [AccountBalanceResponse](https://apis.io/schemas/coinsph/coinsph-account-balance-response/)
+- [CancelQRPHResponse](https://apis.io/schemas/coinsph/coinsph-cancel-qrphresponse/)
+- [CashInRefundRequest](https://apis.io/schemas/coinsph/coinsph-cash-in-refund-request/)
+- [ChannelQRCodeMap](https://apis.io/schemas/coinsph/coinsph-channel-qrcode-map/)
+- [CheckoutRefundData](https://apis.io/schemas/coinsph/coinsph-checkout-refund-data/)
+- [CheckoutStatusResponse](https://apis.io/schemas/coinsph/coinsph-checkout-status-response/)
+- [CreateAccountResponse](https://apis.io/schemas/coinsph/coinsph-create-account-response/)
+- [CreateCheckoutRequest](https://apis.io/schemas/coinsph/coinsph-create-checkout-request/)
+- [CreateCheckoutResponse](https://apis.io/schemas/coinsph/coinsph-create-checkout-response/)
+- [CreateValidationRequest](https://apis.io/schemas/coinsph/coinsph-create-validation-request/)
+- [CreateValidationResponse](https://apis.io/schemas/coinsph/coinsph-create-validation-response/)
+- [CreateVirtualAccountSuccess](https://apis.io/schemas/coinsph/coinsph-create-virtual-account-success/)
+- [CryptoDestination](https://apis.io/schemas/coinsph/coinsph-crypto-destination/)
+- [DynamicQRPHResponse](https://apis.io/schemas/coinsph/coinsph-dynamic-qrphresponse/)
+- [FiatBaseResponse](https://apis.io/schemas/coinsph/coinsph-fiat-base-response/)
+- [FiatDestination](https://apis.io/schemas/coinsph/coinsph-fiat-destination/)
+- [GetCreateAccountResponse](https://apis.io/schemas/coinsph/coinsph-get-create-account-response/)
+- [InitOnChainFundResponse](https://apis.io/schemas/coinsph/coinsph-init-on-chain-fund-response/)
+- [OrderDetailsResponse](https://apis.io/schemas/coinsph/coinsph-order-details-response/)
+- [OTCTradingPair](https://apis.io/schemas/coinsph/coinsph-otctrading-pair/)
+- [PaymentExecutionResponse](https://apis.io/schemas/coinsph/coinsph-payment-execution-response/)
+- [PaymentPreviewResponse](https://apis.io/schemas/coinsph/coinsph-payment-preview-response/)
+- [PaymentResultResponse](https://apis.io/schemas/coinsph/coinsph-payment-result-response/)
+- [QRPHStatusResponse](https://apis.io/schemas/coinsph/coinsph-qrphstatus-response/)
+- [RampCallbackRequest](https://apis.io/schemas/coinsph/coinsph-ramp-callback-request/)
+- …and 17 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Coinsph Context](https://apis.io/jsonld/coinsph/coinsph-context/)
 
 #### Collections (26)
 
@@ -154,29 +191,40 @@ Postman and Open Collection request collections.
 - [TRADING Account Virtual Account API](https://apis.io/collections/coinsph/open-coinsph-virtual-account-api/)
 - …and 1 more published on APIs.io
 
-#### Overlays (11)
+#### Overlays (16)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Coinsph Account Overlay](https://apis.io/overlays/coinsph/coinsph-account-overlay/)
-- [Coinsph Account Validation Overlay](https://apis.io/overlays/coinsph/coinsph-account-validation-overlay/)
-- [Coinsph Convert Overlay](https://apis.io/overlays/coinsph/coinsph-convert-overlay/)
-- [Coinsph Listenkey Overlay](https://apis.io/overlays/coinsph/coinsph-listenkey-overlay/)
-- [Coinsph Markets Overlay](https://apis.io/overlays/coinsph/coinsph-markets-overlay/)
-- [Coinsph Payment Overlay](https://apis.io/overlays/coinsph/coinsph-payment-overlay/)
-- [Coinsph Ramp Overlay](https://apis.io/overlays/coinsph/coinsph-ramp-overlay/)
-- [Coinsph Spot Overlay](https://apis.io/overlays/coinsph/coinsph-spot-overlay/)
-- [Coinsph Sub Account Overlay](https://apis.io/overlays/coinsph/coinsph-sub-account-overlay/)
-- [Coinsph System Overlay](https://apis.io/overlays/coinsph/coinsph-system-overlay/)
-- [Coinsph Wallet Overlay](https://apis.io/overlays/coinsph/coinsph-wallet-overlay/)
+- [Coins.ph Account Overlay](https://apis.io/overlays/coinsph/coinsph-account-overlay/)
+- [Coins.ph Account Validation Overlay](https://apis.io/overlays/coinsph/coinsph-account-validation-overlay/)
+- [Coins.ph Checkout Api Certification Overlay](https://apis.io/overlays/coinsph/coinsph-checkout-api-certification-overlay/)
+- [Coins.ph Checkout Refund Api Certification Overlay](https://apis.io/overlays/coinsph/coinsph-checkout-refund-api-certification-overlay/)
+- [Coins.ph Collections Crypto Api Certification Overlay](https://apis.io/overlays/coinsph/coinsph-collections-crypto-api-certification-overlay/)
+- [Coins.ph Collections Qrph Api Certification Overlay](https://apis.io/overlays/coinsph/coinsph-collections-qrph-api-certification-overlay/)
+- [Coins.ph Convert Overlay](https://apis.io/overlays/coinsph/coinsph-convert-overlay/)
+- [Coins.ph Listenkey Overlay](https://apis.io/overlays/coinsph/coinsph-listenkey-overlay/)
+- [Coins.ph Markets Overlay](https://apis.io/overlays/coinsph/coinsph-markets-overlay/)
+- [Coins.ph Payment Overlay](https://apis.io/overlays/coinsph/coinsph-payment-overlay/)
+- [Coins.ph Ramp Overlay](https://apis.io/overlays/coinsph/coinsph-ramp-overlay/)
+- [Coins.ph Scan To Pay Api Certification Overlay](https://apis.io/overlays/coinsph/coinsph-scan-to-pay-api-certification-overlay/)
+- [Coins.ph Spot Overlay](https://apis.io/overlays/coinsph/coinsph-spot-overlay/)
+- [Coins.ph Sub Account Overlay](https://apis.io/overlays/coinsph/coinsph-sub-account-overlay/)
+- [Coins.ph System Overlay](https://apis.io/overlays/coinsph/coinsph-system-overlay/)
+- [Coins.ph Wallet Overlay](https://apis.io/overlays/coinsph/coinsph-wallet-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Coins.ph API Rules](https://apis.io/rules/coinsph/coinsph-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Coinsph Authentication](https://apis.io/security/coinsph/coinsph-authentication/)
-- [Coinsph Domain Security](https://apis.io/security/coinsph/coinsph-domain-security/)
-- [Coinsph Vulnerability Disclosure](https://apis.io/security/coinsph/coinsph-vulnerability-disclosure/)
+- [Coins.ph Authentication](https://apis.io/security/coinsph/coinsph-authentication/)
+- [Coins.ph Domain Security](https://apis.io/security/coinsph/coinsph-domain-security/)
+- [Coins.ph Vulnerability Disclosure](https://apis.io/security/coinsph/coinsph-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -198,18 +246,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.6** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 58.9 |
-| Contract governance | 4.5 |
-| Operational transparency | 44.7 |
-| Developer ergonomics | 54.2 |
-| Access clarity | 31.6 |
+| Contract governance | 18.2 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 73.2 |
+| Access clarity | 36.2 |
 
-**Agent readiness 35.1** — agent-ready
+**Agent readiness 34.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -222,7 +270,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -234,6 +282,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.7** — Payments
 
