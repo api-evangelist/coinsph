@@ -226,6 +226,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Coins.ph Domain Security](https://apis.io/security/coinsph/coinsph-domain-security/)
 - [Coins.ph Vulnerability Disclosure](https://apis.io/security/coinsph/coinsph-vulnerability-disclosure/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [Coins.ph Rate Limits](https://apis.io/rate-limits/coinsph/coinsph-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
